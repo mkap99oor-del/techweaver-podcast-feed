@@ -21,6 +21,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://mkap99oor-del.github.io/techweaver-podcast-feed/cover.jpg"/>
     <item>
+      <title>You Didn't Get Smarter. You Just Stopped Thinking.</title>
+      <itunes:title>You Didn't Get Smarter. You Just Stopped Thinking.</itunes:title>
+      <description>Every time you let AI write the draft, solve the problem, or skip the struggle, your brain takes a quiet loan. MIT finally gave it a name: cognitive debt. In Episode 2 of TechWeaver, Jake Wellingson digs into the real studies showing what happens to human memory, skepticism, and critical thinking when convenience replaces mental reps—and why the future is splitting into two very different kinds of minds. Chapters: 00:02 Intro | 00:24 Cold Open: The Blank Page Test | 00:47 You Didn't Get Smarter. You Just Stopped Thinking. | 01:06 Act 1: The Receipts (MIT Media Lab &amp; Cognitive Debt) | 02:03 Act 2: Real Talk (Microsoft Research &amp; the GPS Effect) | 02:52 Act 3: The Two-Brain Split | 03:47 Sign-Off. Sources: MIT Media Lab (Jun 2025 &amp; Jun 2026), Microsoft Research (CHI 2025), APA Monitor on Psychology (Jul 2026), Pew Research Center. Disclaimer: Scripted and produced using original research and AI-assisted narration. Hosted by fictional researcher Jake Wellingson.</description>
+      <enclosure url="https://mkap99oor-del.github.io/techweaver-podcast-feed/episodes/ep02_stopped_thinking.mp3" length="5970153" type="audio/mpeg"/>
+      <guid isPermaLink="false">techweaver-ep02-ep02_stopped_thinking</guid>
+      <pubDate>Sat, 26 Dec 2026 04:22:08 +0000</pubDate>
+      <itunes:duration>04:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>2</itunes:episode>
+      <itunes:image href="https://mkap99oor-del.github.io/techweaver-podcast-feed/episodes/ep02_cover.jpg"/>
+    </item>
+    <item>
       <title>Ep. 01: Nobody fired you, they just stop hiring you....</title>
       <itunes:title>Ep. 01: Nobody fired you, they just stop hiring you....</itunes:title>
       <description>Hosted by Jake Wellingson, Lead Disruption Researcher at TechWeaver. Everyone braced for loud mass layoffs. What actually happened in 2026 was way quieter: AI agents quietly sawed off the bottom rung of the career ladder. Chapters: 00:02 Intro | 00:24 Cold Open | 00:56 Title | 01:17 Act 1: Receipts (Stanford, Indeed, Anthropic) | 02:25 Act 2: Real Talk (NY Fed, SignalFire) | 03:19 Act 3: Ten-Year Trap (Opsera) | 04:20 Closing &amp; Ep. 02 Teaser | 04:44 Sign-Off.</description>
