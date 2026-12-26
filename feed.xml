@@ -21,6 +21,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://mkap99oor-del.github.io/techweaver-podcast-feed/cover.jpg"/>
     <item>
+      <title>Three Seconds to Steal Your Voice</title>
+      <itunes:title>Three Seconds to Steal Your Voice</itunes:title>
+      <description>It takes just 3 seconds of audio—a voicemail, a reel, a quick work call—to clone a human voice with ~85% accuracy. So what happens when your own ears stop being proof? In Episode 3 of TechWeaver, Jake Wellingson traces the $893M surge in AI-linked fraud, the real-time deepfake call that cost one company $25.6M, and the invisible tax of spending 114 hours a year just doubting what's real. Plus: the 10-second habit the FBI and FTC actually recommend. Chapters: 00:02 Intro | 00:24 Cold Open: The 11 PM Phone Call | 00:45 Three Seconds to Steal Your Voice | 01:00 Act 1: The Receipts (McAfee, Gartner &amp; Arup Case) | 01:42 Act 2: The Invisible Tax (FBI IC3 &amp; FTC Data) | 02:29 Act 3: The Trust Collapse &amp; Safe-Word Rule | 03:27 Sign-Off. Sources: McAfee State of the Scamiverse 2026 (US &amp; India), FBI IC3 2025 AI fraud data, U.S. FTC 2025 Fraud Report, Gartner 2026 CISO survey, Arup $25.6M case. Disclaimer: Scripted and produced using original research and AI-assisted narration. Hosted by fictional researcher Jake Wellingson.</description>
+      <enclosure url="https://mkap99oor-del.github.io/techweaver-podcast-feed/episodes/ep03_stolen_voice.mp3" length="5495796" type="audio/mpeg"/>
+      <guid isPermaLink="false">techweaver-ep03-ep03_stolen_voice</guid>
+      <pubDate>Sat, 26 Dec 2026 04:38:08 +0000</pubDate>
+      <itunes:duration>03:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>3</itunes:episode>
+      <itunes:image href="https://mkap99oor-del.github.io/techweaver-podcast-feed/episodes/ep03_cover.jpg"/>
+    </item>
+    <item>
       <title>You Didn't Get Smarter. You Just Stopped Thinking.</title>
       <itunes:title>You Didn't Get Smarter. You Just Stopped Thinking.</itunes:title>
       <description>Every time you let AI write the draft, solve the problem, or skip the struggle, your brain takes a quiet loan. MIT finally gave it a name: cognitive debt. In Episode 2 of TechWeaver, Jake Wellingson digs into the real studies showing what happens to human memory, skepticism, and critical thinking when convenience replaces mental reps—and why the future is splitting into two very different kinds of minds. Chapters: 00:02 Intro | 00:24 Cold Open: The Blank Page Test | 00:47 You Didn't Get Smarter. You Just Stopped Thinking. | 01:06 Act 1: The Receipts (MIT Media Lab &amp; Cognitive Debt) | 02:03 Act 2: Real Talk (Microsoft Research &amp; the GPS Effect) | 02:52 Act 3: The Two-Brain Split | 03:47 Sign-Off. Sources: MIT Media Lab (Jun 2025 &amp; Jun 2026), Microsoft Research (CHI 2025), APA Monitor on Psychology (Jul 2026), Pew Research Center. Disclaimer: Scripted and produced using original research and AI-assisted narration. Hosted by fictional researcher Jake Wellingson.</description>
