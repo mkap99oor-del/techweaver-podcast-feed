@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>TechWeaver</title>
+    <link>https://mkap99oor-del.github.io/techweaver-podcast-feed/</link>
+    <atom:link href="https://mkap99oor-del.github.io/techweaver-podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>en-us</language>
+    <copyright>&#xA9; 2026 TechWeaver</copyright>
+    <itunes:author>Jake Wellingson — TechWeaver</itunes:author>
+    <itunes:owner>
+      <itunes:name>Jake Wellingson — TechWeaver</itunes:name>
+      <itunes:email>YOUR_EMAIL@EXAMPLE.COM</itunes:email>
+    </itunes:owner>
+    <description>Hosted by Jake Wellingson, Lead Disruption Researcher at TechWeaver. Dark documentary episodes tracing the fault lines where emerging technology meets human fear. Note: Scripted and produced using original research and AI-assisted narration.</description>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Technology"/>
+    <itunes:category text="Business"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://mkap99oor-del.github.io/techweaver-podcast-feed/cover.jpg"/>
+    <item>
+      <title>Ep. 01: Nobody fired you, they just stop hiring you....</title>
+      <itunes:title>Ep. 01: Nobody fired you, they just stop hiring you....</itunes:title>
+      <description>Hosted by Jake Wellingson, Lead Disruption Researcher at TechWeaver. Everyone braced for loud mass layoffs. What actually happened in 2026 was way quieter: AI agents quietly sawed off the bottom rung of the career ladder. Chapters: 00:02 Intro | 00:24 Cold Open | 00:56 Title | 01:17 Act 1: Receipts (Stanford, Indeed, Anthropic) | 02:25 Act 2: Real Talk (NY Fed, SignalFire) | 03:19 Act 3: Ten-Year Trap (Opsera) | 04:20 Closing &amp; Ep. 02 Teaser | 04:44 Sign-Off.</description>
+      <enclosure url="https://mkap99oor-del.github.io/techweaver-podcast-feed/episodes/ep01_nobody_fired_you.mp3" length="7357255" type="audio/mpeg"/>
+      <guid isPermaLink="false">techweaver-ep01-ep01_nobody_fired_you</guid>
+      <pubDate>Sat, 26 Dec 2026 03:27:31 +0000</pubDate>
+      <itunes:duration>04:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>1</itunes:episode>
+      <itunes:image href="https://mkap99oor-del.github.io/techweaver-podcast-feed/episodes/ep01_cover.jpg"/>
+    </item>
+  </channel>
+</rss>
